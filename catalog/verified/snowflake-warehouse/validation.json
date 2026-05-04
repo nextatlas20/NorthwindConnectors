@@ -1,0 +1,19 @@
+{
+  "connector": "snowflake-warehouse",
+  "validated_at": "2025-11-18",
+  "score": 90,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "incremental_load",
+      "passed": true
+    },
+    {
+      "name": "credential_rotation",
+      "passed": true
+    }
+  ]
+}

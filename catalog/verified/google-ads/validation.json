@@ -1,0 +1,19 @@
+{
+  "connector": "google-ads",
+  "validated_at": "2025-12-02",
+  "score": 87,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "quota_guard",
+      "passed": true
+    },
+    {
+      "name": "account_link",
+      "passed": true
+    }
+  ]
+}

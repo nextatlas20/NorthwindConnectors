@@ -1,0 +1,7 @@
+id: snowflake-warehouse
+display_name: Snowflake Warehouse
+owner: leo-martin
+squad: Analytics
+version: 1.2.0
+category: warehouse
+requires: []

@@ -1,0 +1,15 @@
+{
+  "connector": "mailchimp-audience",
+  "validated_at": "2026-01-20",
+  "score": 82,
+  "checks": [
+    {
+      "name": "list_sync",
+      "passed": true
+    },
+    {
+      "name": "unsubscribe_handling",
+      "passed": true
+    }
+  ]
+}
