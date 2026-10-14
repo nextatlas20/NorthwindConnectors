@@ -1,0 +1,19 @@
+{
+  "connector": "hubspot-marketing",
+  "validated_at": "2026-10-14",
+  "score": 88,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "rate_limit_documented",
+      "passed": false
+    },
+    {
+      "name": "sample_payload",
+      "passed": true
+    }
+  ]
+}
