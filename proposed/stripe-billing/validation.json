@@ -1,0 +1,19 @@
+{
+  "connector": "stripe-billing",
+  "validated_at": "2026-10-21",
+  "score": 95,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "invoice_replay",
+      "passed": true
+    },
+    {
+      "name": "webhook_signature",
+      "passed": true
+    }
+  ]
+}

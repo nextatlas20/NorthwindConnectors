@@ -1,0 +1,7 @@
+id: stripe-billing
+display_name: Stripe Billing
+owner: mia-chen
+squad: Revenue Ops
+version: 1.1.0
+category: billing
+requires: [salesforce-crm]
