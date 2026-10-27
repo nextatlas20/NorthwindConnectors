@@ -1,0 +1,7 @@
+id: bigquery-export
+display_name: BigQuery Export
+owner: leo-martin
+squad: Analytics
+version: 2.0.0
+category: warehouse
+requires: [snowflake-warehouse]
