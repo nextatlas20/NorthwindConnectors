@@ -1,0 +1,7 @@
+id: shopify-orders
+display_name: Shopify Orders
+owner: priya-n
+squad: Commerce
+version: 0.5.0
+category: commerce
+requires: []
