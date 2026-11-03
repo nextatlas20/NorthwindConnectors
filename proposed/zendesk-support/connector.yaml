@@ -1,0 +1,7 @@
+id: zendesk-support
+display_name: Zendesk Support
+owner: sam-ito
+squad: Support
+version: 0.9.0
+category: support
+requires: []
