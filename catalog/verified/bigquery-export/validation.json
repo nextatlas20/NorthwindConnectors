@@ -1,0 +1,19 @@
+{
+  "connector": "bigquery-export",
+  "validated_at": "2026-10-27",
+  "score": 84,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "partition_pruning",
+      "passed": true
+    },
+    {
+      "name": "quota_guard",
+      "passed": true
+    }
+  ]
+}

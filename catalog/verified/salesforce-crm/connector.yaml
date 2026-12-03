@@ -1,0 +1,7 @@
+id: salesforce-crm
+display_name: Salesforce CRM
+owner: dana-ops
+squad: Revenue Ops
+version: 1.0.0
+category: crm
+requires: []

@@ -1,0 +1,8 @@
+{
+  "release": "2026-Q4",
+  "total": 2,
+  "connectors": [
+    "bigquery-export",
+    "salesforce-crm"
+  ]
+}
