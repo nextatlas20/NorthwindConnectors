@@ -1,0 +1,19 @@
+{
+  "connector": "salesforce-crm",
+  "validated_at": "2026-10-09",
+  "score": 92,
+  "checks": [
+    {
+      "name": "schema_valid",
+      "passed": true
+    },
+    {
+      "name": "incremental_sync",
+      "passed": true
+    },
+    {
+      "name": "credential_rotation",
+      "passed": true
+    }
+  ]
+}
